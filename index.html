@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bollywood Daily — Guess the Movie of the Day 🎬</title>
+<meta name="description" content="A free daily Bollywood guessing game. One movie a day, six guesses, emoji clues, famous dialogues and a shareable result grid.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="marquee" aria-hidden="true"></div>
+<main class="card">
+  <header>
+    <p class="kicker">🎬 Ek din, ek film</p>
+    <h1>Bollywood<br>Daily</h1>
+    <p class="sub" id="mode-label">Guess today's movie in 6 tries</p>
+  </header>
+
+  <section class="stats" id="stats" aria-label="Your stats"></section>
+
+  <section class="hints" id="hints" aria-live="polite"></section>
+
+  <form id="guess-form" autocomplete="off">
+    <label class="sr" for="guess-input">Movie title</label>
+    <input id="guess-input" list="movie-list" placeholder="Type a movie name…" enterkeyhint="go">
+    <datalist id="movie-list"></datalist>
+    <button type="submit" id="guess-btn">Guess</button>
+  </form>
+  <p class="msg" id="msg" role="status"></p>
+
+  <ol class="guesses" id="guesses"></ol>
+
+  <section class="result" id="result" hidden></section>
+
+  <footer>
+    <button class="ghost" id="practice-btn" type="button">🎲 Practice mode</button>
+    <button class="ghost" id="daily-btn" type="button" hidden>📅 Back to daily</button>
+    <p class="countdown" id="countdown"></p>
+    <p class="credit">Free &amp; open source · <a href="https://github.com/klakhotia96/bollywood-daily" rel="noopener">GitHub</a></p>
+  </footer>
+</main>
+<div class="marquee bottom" aria-hidden="true"></div>
+<script src="data/movies.js"></script>
+<script src="lib/game.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

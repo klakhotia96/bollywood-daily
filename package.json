@@ -1,0 +1,9 @@
+{
+  "name": "bollywood-daily",
+  "version": "0.1.0",
+  "description": "Bollywood Daily — a free daily Bollywood movie guessing game. One film a day, six guesses, emoji clues and famous dialogues.",
+  "private": true,
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "keywords": ["bollywood", "game", "wordle", "movies", "daily-game", "javascript"]
+}
